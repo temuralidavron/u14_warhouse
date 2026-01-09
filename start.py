@@ -68,3 +68,4 @@ def start_project():
 
 
 start_project()
+print("zor project ekan")
